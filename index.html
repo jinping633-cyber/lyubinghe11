@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LYU BINGHE — Contemporary Artist">
+  <title>LYU BINGHE</title>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 左側裝飾 — 縱向鋪滿視口高度，等比縮放 -->
+  <aside class="page-side page-side--left" aria-hidden="true">
+    <img class="page-side__img" src="images/side-border-left.png" alt="">
+  </aside>
+
+  <!-- ============================================================
+       APP SHELL
+       ============================================================ -->
+  <div id="app" class="app">
+
+    <!-- ==========================================================
+         LANDING PAGE
+         First screen: centered artwork, name, subtitle
+         ========================================================== -->
+    <section id="landing" class="landing" aria-label="Welcome">
+      <div class="landing__inner">
+
+        <!-- Hero banner — looping slideshow -->
+        <figure class="landing__artwork">
+          <div class="landing__slideshow" id="hero-slideshow" aria-live="off">
+            <img class="landing__artwork-img is-active" src="images/banner-01.png" alt="LYU BINGHE — portrait, 2025" width="480" height="640">
+            <img class="landing__artwork-img" src="images/banner-02.png" alt="LYU BINGHE — portrait, 2025" width="480" height="640">
+            <img class="landing__artwork-img" src="images/banner-03.png" alt="LYU BINGHE — portrait, 2025" width="480" height="640">
+            <img class="landing__artwork-img" src="images/banner-04.png" alt="LYU BINGHE — portrait, 2025" width="480" height="640">
+            <img class="landing__artwork-img" src="images/banner-05.png" alt="LYU BINGHE — portrait, 2025" width="480" height="640">
+          </div>
+        </figure>
+
+        <!-- Artist identity -->
+        <header class="landing__identity">
+          <h1 class="landing__name" id="artist-name" tabindex="0" role="button" aria-label="Enter portfolio">
+            <span class="landing__name-part">LYU</span>
+            <span class="landing__name-part">BINGHE</span>
+          </h1>
+          <p class="landing__subtitle">What do you want?</p>
+        </header>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         MAIN LAYOUT
+         Revealed after landing transition
+         ========================================================== -->
+    <div id="main" class="main" aria-hidden="true">
+
+      <!-- Persistent header with navigation -->
+      <header class="site-header">
+        <nav class="site-nav" aria-label="Primary">
+          <ul class="site-nav__list">
+            <li><button class="site-nav__link is-active" data-section="bio">Bio</button></li>
+            <li><button class="site-nav__link" data-section="artwork">Artwork</button></li>
+            <li><button class="site-nav__link" data-section="exhibitions">Exhibitions</button></li>
+            <li><button class="site-nav__link" data-section="shop">Shop</button></li>
+            <li><button class="site-nav__link" data-section="contact">Contact</button></li>
+          </ul>
+        </nav>
+      </header>
+
+
+      <!-- ========================================================
+           CONTENT SECTIONS
+           ======================================================== -->
+      <main class="site-content">
+
+        <!-- --------------------------------------------------
+             BIO
+             -------------------------------------------------- -->
+        <section id="bio" class="section is-visible" aria-labelledby="bio-heading">
+          <h2 id="bio-heading" class="section__heading">Bio</h2>
+
+          <figure class="profile-portrait">
+            <img
+              class="profile-portrait__img"
+              src="images/bio-portrait.png"
+              alt="LYU BINGHE portrait"
+              width="400"
+              height="600"
+              loading="lazy"
+            >
+          </figure>
+
+          <div class="profile-grid">
+
+            <article class="profile-block">
+              <h3 class="profile-block__title">Artist Statement</h3>
+              <p class="profile-block__text">
+                My practice centers on gay identity, queer narratives, and socio-political
+                themes. Through performance, sculpture, and documentation, I examine desire,
+                visibility, and the body as a site of both intimacy and resistance — where
+                personal experience intersects with broader cultural and political discourse.
+              </p>
+            </article>
+
+            <article class="profile-block">
+              <h3 class="profile-block__title">Biography</h3>
+              <p class="profile-block__text">
+                LYU BINGHE (b. 2005, China) is an artist currently studying at the Albertina
+                Academy of Fine Arts in Turin, Italy, under the guidance of Franko B. Their
+                artistic practice centers on gay identity, queer narratives, and
+                socio-political themes. In 2026, they present work alongside Franko B in
+                <em>una mostra del cazzo</em> at STUDIODIECI VC, Vercelli — a collaboration
+                curated by Diego Pasqualin that examines masculinity, desire, and the body
+                as a site of both provocation and vulnerability.
+              </p>
+            </article>
+
+            <article class="profile-block">
+              <h3 class="profile-block__title">CV</h3>
+              <ul class="profile-block__list">
+                <li><span class="profile-block__year">2024–</span> Albertina Academy of Fine Arts, Turin — under Franko B</li>
+                <li><span class="profile-block__year">Studio</span> Via Giambone 65, Turin, Italy</li>
+              </ul>
+            </article>
+
+            <article class="profile-block">
+              <h3 class="profile-block__title">Exhibitions</h3>
+              <ul class="profile-block__list">
+                <li>
+                  <span class="profile-block__year">2026</span>
+                  <em>una mostra del cazzo</em>, with Franko B, curated by Diego Pasqualin<br>
+                  STUDIODIECI VC, Piazzetta Pugliese Levi 10, Vercelli, Italy<br>
+                  18 April — 31 May · Opening 18 April, 17:00
+                </li>
+              </ul>
+            </article>
+
+            <article class="profile-block">
+              <h3 class="profile-block__title">Awards</h3>
+              <ul class="profile-block__list">
+                <li><span class="profile-block__year">—</span> Awards forthcoming</li>
+              </ul>
+            </article>
+
+          </div>
+        </section>
+
+
+        <!-- --------------------------------------------------
+             ARTWORK
+             -------------------------------------------------- -->
+        <section id="artwork" class="section" aria-labelledby="artwork-heading" hidden>
+          <h2 id="artwork-heading" class="section__heading">Artwork</h2>
+
+          <div id="artwork-list-view" class="artwork-list-view"></div>
+
+          <article id="artwork-series-view" class="artwork-series-detail" hidden aria-labelledby="artwork-series-title">
+            <button type="button" class="artwork-detail__back" id="artwork-series-back">← Back to Artwork</button>
+            <h3 class="artwork-series-detail__title" id="artwork-series-title"></h3>
+            <p class="artwork-series-detail__meta" id="artwork-series-meta"></p>
+            <p class="artwork-series-detail__intro" id="artwork-series-intro">Click any work for details · Use Full size to zoom</p>
+            <div class="artwork-series-detail__grid" id="artwork-series-grid"></div>
+          </article>
+
+          <article id="artwork-detail-view" class="artwork-detail" hidden aria-labelledby="artwork-detail-title">
+            <button type="button" class="artwork-detail__back" id="artwork-detail-back">← Back to Artwork</button>
+            <p class="artwork-detail__series" id="artwork-detail-series"></p>
+            <h3 class="artwork-detail__title" id="artwork-detail-title"></h3>
+            <p class="artwork-detail__meta" id="artwork-detail-meta"></p>
+            <figure class="artwork-detail__hero">
+              <img class="artwork-detail__hero-img" id="artwork-detail-hero" src="" alt="">
+            </figure>
+            <a
+              class="artwork-buy-btn artwork-detail__buy"
+              id="artwork-detail-buy"
+              href="https://wa.me/393444336012"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Buy</a>
+            <div class="artwork-detail__picker" id="artwork-detail-picker" hidden></div>
+            <div class="artwork-detail__details" id="artwork-detail-details">
+              <h4 class="artwork-detail__details-heading">Detail views</h4>
+              <p class="artwork-detail__details-note">Click any image to view full size.</p>
+              <div class="artwork-detail__details-grid" id="artwork-detail-details-grid"></div>
+            </div>
+            <div class="artwork-detail__description" id="artwork-detail-description" hidden></div>
+          </article>
+        </section>
+
+
+        <!-- --------------------------------------------------
+             EXHIBITIONS
+             -------------------------------------------------- -->
+        <section id="exhibitions" class="section" aria-labelledby="exhibitions-heading" hidden>
+          <h2 id="exhibitions-heading" class="section__heading">Exhibitions</h2>
+
+          <header class="portfolio-exhibition">
+            <h3 class="portfolio-exhibition__title">una mostra del cazzo</h3>
+            <p class="portfolio-exhibition__detail">
+              18 April — 31 May 2026 · STUDIODIECI VC, Vercelli, Italy<br>
+              Franko B &amp; LYU BINGHE · Curated by Diego Pasqualin<br>
+              Piazzetta Pugliese Levi 10, Vercelli · Inauguration Saturday 18 April, 17:00
+            </p>
+            <div class="portfolio-exhibition__summary">
+              <h4 class="portfolio-exhibition__summary-heading">Exhibition Summary</h4>
+              <p class="portfolio-exhibition__summary-text">
+                <em>una mostra del cazzo</em> brings together Franko B and LYU BINGHE at
+                STUDIODIECI VC, Vercelli — a non-profit contemporary art space committed to
+                supporting young artists. Running from 18 April to 31 May 2026 and curated
+                by Diego Pasqualin, the exhibition takes its title from everyday Italian
+                speech and confronts the emblem of masculinity through sculpture, installation,
+                and performance documentation.
+              </p>
+              <p class="portfolio-exhibition__summary-text">
+                The works decontextualise the phallus as both a collective symbol and a site
+                of division — probing virility, desire, vulnerability, and the gap between
+                public propriety and private longing. Franko B’s dramatic awareness meets LYU
+                BINGHE’s irreverent boldness in a presentation that tests comfort, shame, and
+                collective consciousness. Each piece is described by the curator as an erection
+                aimed at the heart: stirring unspoken wishes, totems and taboos intertwined,
+                members stripped of their bodies so they might belong to everyone and no one.
+              </p>
+              <p class="portfolio-exhibition__summary-text">
+                At the threshold of its fifty-five years of inquiry into the contemporary,
+                StudioDieci remains free and accessible — consistent with its mission to
+                promote emerging art. The exhibition stages vulnerability and hypocrisy: the
+                solitude that frightens us most, and the courage required to engage with what
+                we would rather not see. Free admission. Opening Saturday 18 April at 17:00,
+                Piazzetta Pugliese Levi 10, Vercelli.
+              </p>
+            </div>
+          </header>
+
+          <aside class="exhibition-media-kit" aria-label="Exhibition Overview and Media Kit">
+            <h4 class="exhibition-media-kit__heading">Exhibition Overview &amp; Media Kit</h4>
+
+            <div class="exhibition-media-kit__layout">
+              <figure class="exhibition-media-kit__promo">
+                <img
+                  src="images/exhibition/promo-banner.png"
+                  alt="Official promotional banner — una mostra del cazzo, Franko B &amp; LYU BINGHE"
+                  class="exhibition-media-kit__promo-img"
+                  loading="lazy"
+                  width="480"
+                  height="640"
+                >
+                <figcaption class="exhibition-media-kit__promo-caption">Official promotional banner</figcaption>
+              </figure>
+
+              <ul class="exhibition-media-kit__list">
+                <li>
+                  <span class="exhibition-media-kit__label">Press &amp; News Coverage</span>
+                  <a
+                    href="https://primavercelli.it/cultura/a-studio-10-una-mostra-che-rompe-gli-schemi-del-perbenismo/"
+                    class="exhibition-media-kit__link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >Prima Vercelli — Una mostra che rompe gli schemi del perbenismo</a>
+                </li>
+                <li>
+                  <span class="exhibition-media-kit__label">Exhibition Brochure &amp; Introduction (PDF)</span>
+                  <a
+                    href="docs/mostra-franko-b-lyu-binghe.pdf"
+                    class="exhibition-media-kit__link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >TESTO + PIANTINA — Franko B &amp; Lyu Binghe</a>
+                </li>
+                <li>
+                  <span class="exhibition-media-kit__label">Promotional Material</span>
+                  <span class="exhibition-media-kit__text">Also featured in the Exhibition Gallery below, alongside installation and performance documentation.</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="portfolio-subsection">
+            <h4 class="portfolio-subsection__heading">Exhibition Gallery</h4>
+            <div class="portfolio-grid" id="exhibition-grid"></div>
+          </div>
+        </section>
+
+
+        <!-- --------------------------------------------------
+             SHOP
+             -------------------------------------------------- -->
+        <section id="shop" class="section" aria-labelledby="shop-heading" hidden>
+          <h2 id="shop-heading" class="section__heading">Shop</h2>
+
+          <div class="shop-action">
+            <a
+              class="shop-whatsapp-btn"
+              href="https://wa.me/393444336012?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20purchasing%20artwork."
+              target="_blank"
+              rel="noopener noreferrer"
+            >WhatsApp</a>
+          </div>
+        </section>
+
+
+        <!-- --------------------------------------------------
+             CONTACT
+             -------------------------------------------------- -->
+        <section id="contact" class="section" aria-labelledby="contact-heading" hidden>
+          <h2 id="contact-heading" class="section__heading">Contact</h2>
+
+          <div class="contact-grid">
+
+            <div class="contact-block">
+              <h3 class="contact-block__label">Email</h3>
+              <a href="mailto:binghelv0@gmail.com" class="contact-block__link">binghelv0@gmail.com</a>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="contact-block__label">Instagram</h3>
+              <a href="https://instagram.com/linoooooooo11" class="contact-block__link" target="_blank" rel="noopener noreferrer">@linoooooooo11</a>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="contact-block__label">Studio Location</h3>
+              <p class="contact-block__text">Via Giambone 65, Turin, Italy</p>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="contact-block__label">Current Exhibition</h3>
+              <p class="contact-block__text">
+                <em>una mostra del cazzo</em><br>
+                STUDIODIECI VC<br>
+                Piazzetta Pugliese Levi 10, Vercelli, Italy<br>
+                18 April — 31 May 2026
+              </p>
+              <a
+                href="https://primavercelli.it/cultura/a-studio-10-una-mostra-che-rompe-gli-schemi-del-perbenismo/"
+                class="contact-block__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Press coverage — Prima Vercelli</a>
+            </div>
+
+            <div class="contact-block contact-block--newsletter">
+              <h3 class="contact-block__label">Newsletter</h3>
+              <p class="contact-block__text">Receive occasional updates on exhibitions and new work.</p>
+              <form class="newsletter-form" id="newsletter-form" novalidate>
+                <input
+                  type="email"
+                  class="newsletter-form__input"
+                  placeholder="Email address"
+                  aria-label="Email address"
+                  required
+                >
+                <button type="submit" class="newsletter-form__btn">Subscribe</button>
+              </form>
+              <p class="newsletter-form__confirmation" id="newsletter-confirmation" hidden>
+                Thank you. You have been subscribed.
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+
+    <!-- ==========================================================
+         ARTWORK MODAL — Fullscreen portfolio detail
+         ========================================================== -->
+    <div
+      class="modal"
+      id="artwork-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel">
+        <button class="modal__close" data-close-modal aria-label="Close">&times;</button>
+        <figure class="modal__figure">
+          <div class="modal__image" id="modal-image"></div>
+          <video class="modal__video" id="modal-video" controls playsinline hidden></video>
+        </figure>
+        <div class="modal__info">
+          <h3 class="modal__title" id="modal-title"></h3>
+          <p class="modal__meta" id="modal-meta"></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 右側裝飾 — 與左側相同圖片與顯示方式，形成對稱佈局 -->
+  <aside class="page-side page-side--right" aria-hidden="true">
+    <img class="page-side__img" src="images/side-border-left.png" alt="">
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
